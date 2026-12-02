@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# C# / .NET
+bin/
+obj/
+build/
+*.dll
+*.pdb
+*.exe
+
+# Assets / Game Proprietary Binaries (never commit)
+*.tpac
+*.glb
+*.fbx
+*.blend
+*.blend1
+*.dds
+*.dmp
+*.log
+*.rdc
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
